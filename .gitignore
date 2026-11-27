@@ -1,0 +1,15 @@
+
+.venv/
+*.env
+
+data/
+*.db
+*.bak
+
+build/
+dist/
+*.spec
+*.exe
+
+*.txt
+*.ico
